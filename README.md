@@ -7,16 +7,19 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/yashsolanke4364/DSA/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/yashsolanke4364/DSA/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/yashsolanke4364/DSA/tree/main/0075-sort-colors/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/yashsolanke4364/DSA/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/yashsolanke4364/DSA/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/yashsolanke4364/DSA/tree/main/0075-sort-colors/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/yashsolanke4364/DSA/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/yashsolanke4364/DSA/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/yashsolanke4364/DSA/tree/main/0075-sort-colors/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
