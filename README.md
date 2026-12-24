@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0016-3sum-closest](https://github.com/yashsolanke4364/DSA/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/yashsolanke4364/DSA/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/yashsolanke4364/DSA/tree/main/0075-sort-colors/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/yashsolanke4364/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/yashsolanke4364/DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -33,13 +34,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/yashsolanke4364/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/yashsolanke4364/DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/yashsolanke4364/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/yashsolanke4364/DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/yashsolanke4364/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/yashsolanke4364/DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 <!---LeetCode Topics End-->
