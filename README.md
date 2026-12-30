@@ -59,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashsolanke4364/DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/yashsolanke4364/DSA/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [3894-traffic-signal-color](https://github.com/yashsolanke4364/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -70,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashsolanke4364/DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/yashsolanke4364/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/yashsolanke4364/DSA/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/yashsolanke4364/DSA/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
