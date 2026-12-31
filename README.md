@@ -54,11 +54,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1513-number-of-substrings-with-only-1s](https://github.com/yashsolanke4364/DSA/tree/main/1513-number-of-substrings-with-only-1s/) | Medium |
 | [3894-traffic-signal-color](https://github.com/yashsolanke4364/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashsolanke4364/DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [1513-number-of-substrings-with-only-1s](https://github.com/yashsolanke4364/DSA/tree/main/1513-number-of-substrings-with-only-1s/) | Medium |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/yashsolanke4364/DSA/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [3894-traffic-signal-color](https://github.com/yashsolanke4364/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
