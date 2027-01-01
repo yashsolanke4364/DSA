@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0713-subarray-product-less-than-k](https://github.com/yashsolanke4364/DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/yashsolanke4364/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/yashsolanke4364/DSA/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/yashsolanke4364/DSA/tree/main/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -62,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/yashsolanke4364/DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [1513-number-of-substrings-with-only-1s](https://github.com/yashsolanke4364/DSA/tree/main/1513-number-of-substrings-with-only-1s/) | Medium |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/yashsolanke4364/DSA/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
+| [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/yashsolanke4364/DSA/tree/main/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i/) | Medium |
 | [3894-traffic-signal-color](https://github.com/yashsolanke4364/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -74,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0904-fruit-into-baskets](https://github.com/yashsolanke4364/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/yashsolanke4364/DSA/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/yashsolanke4364/DSA/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
+| [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/yashsolanke4364/DSA/tree/main/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
