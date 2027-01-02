@@ -81,4 +81,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/yashsolanke4364/DSA/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0178-rank-scores](https://github.com/yashsolanke4364/DSA/tree/main/0178-rank-scores/) | Medium |
 <!---LeetCode Topics End-->
